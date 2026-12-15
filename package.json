@@ -1,8 +1,8 @@
 {
-  "name": "fullstack_learn",
+  "name": "onboard",
   "version": "1.0.0",
   "private": true,
-  "description": "DevTrack - Full-Stack Issue & Sprint Tracker with React, TypeScript, PostgreSQL (Raw SQL)",
+  "description": "onBoard - Full-Stack Issue & Sprint Tracker with React, TypeScript, PostgreSQL (Raw SQL)",
   "workspaces": [
     "client",
     "server"

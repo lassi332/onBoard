@@ -1,7 +1,7 @@
 {
-  "name": "devtrack-server",
+  "name": "onboard-server",
   "version": "1.0.0",
-  "description": "Backend API for DevTrack using Node.js, Express, TypeScript, and PostgreSQL (Raw SQL)",
+  "description": "Backend API for onBoard using Node.js, Express, TypeScript, and PostgreSQL (Raw SQL)",
   "main": "dist/index.js",
   "scripts": {
     "dev": "tsx watch src/index.ts",
